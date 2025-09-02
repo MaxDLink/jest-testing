@@ -2,7 +2,9 @@
 
 From project root: 
 
-npm install 
+nvm install 
+
+npm install   
 
 npm run dev 
 
