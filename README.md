@@ -1,3 +1,11 @@
+### How to Run
+
+From project root: 
+
+npm install 
+
+npm run dev 
+
 ## Phase 1 REACT Mock 
 
 ## KPI Dashboard 
@@ -42,6 +50,5 @@ onesight/
     styles.css
 
 
-### How to Run 
 
 
